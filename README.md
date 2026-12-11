@@ -27,6 +27,15 @@ JobPilot Kit structures the workflow into four verifiable stages (**F1–F4**) b
 
 ---
 
+## 🛡️ Design Ethos & Platform Compliance
+
+JobPilot Kit is designed around a simple principle: **respect the recruiter's time and respect platform rules.**
+
+- **No Bypass of Platform Restrictions:** The kit can read accessible public job pages. It does not circumvent login walls, `429` rate limits, CAPTCHAs, or anti-automation restrictions on LinkedIn, Indeed, or employer portals. When a site restricts automated access, that automated path stops. The user can import the job description manually.
+- **Candidate-Grounded, Human-Reviewed:** The scripts do not invent qualifications or send unattended applications. Tailored résumés, cover letters, and form answers use the candidate's confirmed history and require explicit human review before submission.
+
+---
+
 <a name="why-this-exists"></a>
 
 ## 🎯 Why This Exists: Speed Is the Wrong Optimization Target
