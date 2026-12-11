@@ -142,12 +142,14 @@ git clone https://github.com/Wenxuan-Luo11/jobpilot-kit.git
 cd jobpilot-kit
 
 python -m venv .venv
-# Windows: .venv\Scripts\Activate.ps1
-# macOS/Linux: source .venv/bin/activate
+# macOS/Linux:
+source .venv/bin/activate
 
 python -m pip install -r requirements-demo.txt
 python verify_demo.py
 ```
+On Windows PowerShell, run the clone and venv commands above, then use `.\.venv\Scripts\python.exe -m pip install -r requirements-demo.txt` and `.\.venv\Scripts\python.exe verify_demo.py` instead of activating the environment.
+
 Inspect `build/quickstart/` for the generated synthetic JD, partial question inventory, one-page résumé PDF, and one-page cover letter PDF.
 
 ### 2. Run Browser Approval-Gate & Full Unit Tests
