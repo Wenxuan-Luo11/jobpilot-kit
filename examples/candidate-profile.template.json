@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "updated_at": null,
+  "resume_source": {
+    "path": null,
+    "sha256": null
+  },
+  "identity": {
+    "name": null
+  },
+  "target": {
+    "roles": [],
+    "locations": [],
+    "hard_exclusions": []
+  },
+  "skills": [],
+  "projects": [],
+  "availability": {
+    "hours_per_week": null,
+    "office_days": []
+  },
+  "work_authorization": {
+    "currently_authorized": null,
+    "sponsorship_required_from": null,
+    "evidence_type": null
+  },
+  "languages": {},
+  "open_questions": [],
+  "privacy": {
+    "publication_allowed": false
+  }
+}

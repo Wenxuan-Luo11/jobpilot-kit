@@ -1,0 +1,84 @@
+Application workflow and acceptance
+
+1. Read the exact job. Verify employer, title and requisition or equivalent URL.
+2. Use the confirmed original resume and supplied cover-letter text. Compile
+   and inspect the PDFs. Keep source, exports and logs private.
+3. Inventory the actual form. Draft answers with evidence and mark unknowns.
+4. With authorization, fill and upload. Re-read the live fields and attachment
+   names. Compare with the intended values, including phone country, salary
+   period and currency, and whether sponsorship refers to the future.
+5. Show the user the exact answers and files. Keep the final approval tied to
+   this version. If a material value or file changes, review it again.
+6. Treat ambiguous Continue controls as possible submission points. Stop for explicit approval of the current snapshot before clicking. Submit once after approval. Observe confirmation, validation errors or a
+   verification prompt. Hand verification to the user. If the tab disappears
+   or the result is ambiguous, look for a receipt before retrying. Record
+   browser-confirmed and user-confirmed outcomes separately.
+
+The published scripts cover local extraction, material exports and question
+inventory. Browser operation, final review and submission currently use the
+host assistant and human collaboration. Validate on different ATS platforms
+before claiming broad coverage.
+
+### Submission modes
+
+- User submits: the agent prepares a review snapshot and hands the live form
+  to the user. The agent-side gate always rejects activation. After the
+  user acts, inspect the receipt without retrying the submission.
+- Approved agent: an adapter must route every potentially submitting
+  activation, including ambiguous Continue, through ContinueGate.activate.
+  Re-read the current destination, posting, answers and staged hashes
+  immediately before the action. Pass only the snapshot digest explicitly
+  approved by the human after reviewing those exact values. A truthy flag,
+  prior answer confirmation and button label are not approval. Keep the
+  gate for the application attempt; after navigation loss, recover the
+  receipt before attempting anything else.
+
+The mock form uses a real HTTP POST target labelled Continue and covers
+absent approval, stale approval after a same-filename replacement, the
+user-submits mode, one allowed activation and recovery after a dropped
+response. This is a gate for cooperating adapters. It does not intercept an
+arbitrary host browser tool and must not be described as a live ATS guard
+until a browser adapter uses it as its sole path to activation.
+
+The optional Playwright adapter is BrowserContinue in browser_workflow.py.
+It reads the actual browser form, including file bytes and destination,
+then gates its only activation method. The browser test intercepts all
+network requests and counts actual Continue POSTs. CI installs Chromium
+and runs the browser tests with RUN_BROWSER_TESTS=1. The current adapter
+covers standard HTML POST forms with an explicit job_id field and a
+verified action. It is not a generic adapter for arbitrary live ATS forms.
+Keep each adapter instance alive for the entire attempt. The host must
+restrict its submit access to this adapter; a separate raw browser tool
+or a new process is outside its in-memory gate.
+Review optional fields against candidate preferences before handoff. If they delegate desired compensation, use prompts/salary-expectation.txt and fill the evidence-based estimate even when optional. Report units, estimate basis, and any unconfirmed values.
+
+## Ashby forms
+
+Use AshbyContinue from ashby_workflow.py when the official Ashby page uses
+its JavaScript submission button rather than a native HTML form. The host
+supplies a Playwright Page, exact /application URL and job UUID, visible
+title, unique root and title selectors, and one field mapping per observed
+question. Each mapping has a CSS selector and kind: value, checked, or
+pressed. Map both sides of custom yes/no controls as separate observations.
+Map optional fields and file inputs too; an unmapped visible field or a
+populated unreviewed upload blocks the gate. If Ashby changes its DOM,
+stop and update the mapping from current observations.
+
+Provide the staged paths and file hashes, a receipt selector and expected
+receipt text, and (in approved_agent mode) a stable private attempt journal
+path reused for this application across process restarts. Store all these
+inputs under private/ or outside the repository. Do not copy any live
+form, DOM report, receipt or candidate details into fixtures.
+
+Call review() before asking the human to approve the exact snapshot.
+Once they approve, pass that digest to activate(). The adapter re-reads
+browser values and hashes, checks them again immediately before clicking,
+and creates the attempt journal before the action. With user_submits
+mode, hand off the tab and read receipt() afterwards. An existing journal
+or unknown outcome requires receipt investigation; do not delete the
+journal to retry. Do not bypass the adapter with raw clicks as an agent.
+
+The test fixture exercises Ashby-shaped JavaScript UI with synthetic data,
+intercepted requests and same-URL success. It is not a blanket claim that
+every Ashby configuration is supported. CAPTCHA and any other
+user-intervention screen must be handed to the user.

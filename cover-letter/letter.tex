@@ -1,0 +1,23 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage[a4paper,left=2cm,right=2.6cm,top=2.7cm,bottom=3.3cm,footskip=1.35cm]{geometry}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{bar}{HTML}{4BFBBA}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.85em}
+\raggedright
+\begin{document}
+\fontsize{11pt}{14pt}\selectfont
+{\Huge\bfseries @@NAME@@\par}
+{\Large @@ROLE@@\par}
+\vspace{1.2em}
+{\large\bfseries To: @@RECIPIENT@@\par}
+\vspace{0.35em}
+@@BODY@@
+\par\vspace{0.6em}\vfill
+{\fontsize{10pt}{12pt}\selectfont\upshape @@CONTACT@@\par\vspace{3pt}
+{\color{bar}\rule{\textwidth}{1.5mm}}\par}
+\end{document}

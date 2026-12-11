@@ -1,0 +1,15 @@
+{
+  "name": "Example Candidate",
+  "role": "Example Applied AI Engineer",
+  "recipient": "Example Company",
+  "greeting": "Dear Hiring Team,",
+  "paragraphs": [
+    "I am applying for the Example Applied AI Engineer role. Your focus on building small prototypes and explaining results to business colleagues matches how I work.",
+    "I have built API integrations with documented error recovery and worked with stakeholders to clarify technical requirements. I would bring that experience to your AI projects.",
+    "Thank you for considering my application. I would welcome the opportunity to discuss how I could contribute."
+  ],
+  "closing": "Sincerely,",
+  "location": "Amsterdam, Netherlands",
+  "phone": "",
+  "email": "candidate@example.com"
+}

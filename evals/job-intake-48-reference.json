@@ -1,0 +1,965 @@
+[
+  {
+    "id": "linkedin-noa",
+    "url": "https://www.linkedin.com/jobs/view/4489598068/",
+    "reference": {
+      "title": "AI Native Growth Marketer",
+      "company": "Docplanner",
+      "anchors": [
+        "Noa Notes",
+        "first session",
+        "landing pages"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "Noa Notes": true,
+      "first session": true,
+      "landing pages": true
+    }
+  },
+  {
+    "id": "linkedin-strativ",
+    "url": "https://www.linkedin.com/jobs/view/4499232359/",
+    "reference": {
+      "title": "AI Engineer",
+      "company": "Strativ Group",
+      "anchors": [
+        "12-month",
+        "RAG",
+        "Docker"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "12-month": true,
+      "RAG": true,
+      "Docker": true
+    }
+  },
+  {
+    "id": "indeed-good-company",
+    "url": "https://nl.indeed.com/viewjob?jk=3db13903e8b535d6",
+    "reference": {
+      "title": "AI Engineer",
+      "company": "Good Company",
+      "anchors": [
+        "RAG",
+        "Python",
+        "Azure"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "RAG": true,
+      "Python": true,
+      "Azure": true
+    }
+  },
+  {
+    "id": "indeed-dev-talents",
+    "url": "https://nl.indeed.com/viewjob?jk=e7052279c1e856f7",
+    "reference": {
+      "title": "AI Developer",
+      "company": "Dev Talents",
+      "anchors": [
+        "midlance",
+        "FastAPI",
+        "Kubernetes"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "midlance": true,
+      "FastAPI": true,
+      "Kubernetes": true
+    }
+  },
+  {
+    "id": "recruitee-metyis",
+    "url": "https://metyisag.recruitee.com/o/ai-solutions-engineer-5",
+    "reference": {
+      "title": "AI Solutions Engineer",
+      "company": "Metyis",
+      "anchors": [
+        "harness engineering",
+        "knowledge graphs",
+        "LangGraph"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "harness engineering": true,
+      "knowledge graphs": true,
+      "LangGraph": true
+    }
+  },
+  {
+    "id": "recruitee-sunweb",
+    "url": "https://jobs.sunwebgroup.com/o/ai-continuous-improvement-specialist",
+    "reference": {
+      "title": "AI Continuous Improvement Specialist",
+      "company": "Sunweb Group",
+      "anchors": [
+        "discovery workshops",
+        "approved data sources",
+        "retrieval"
+      ]
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "workday-applied-ai",
+    "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/Netherlands-Amsterdam/Associate-Applied-AI-Architect--Entry-Level-_JR-0112023",
+    "reference": {
+      "title": "Associate Applied AI Architect",
+      "company": "Workday",
+      "anchors": [
+        "Agent Test Drives",
+        "playbooks",
+        "Model Context Protocol"
+      ]
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "emply-atradius",
+    "url": "https://careers.atradius.com/ad/ai-innovation-governance-intern/3hxr5r",
+    "reference": {
+      "title": "AI & Innovation Governance Intern",
+      "company": "Atradius",
+      "anchors": [
+        "AI Registry",
+        "Steering Board",
+        "PowerPoint"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "AI Registry": true,
+      "Steering Board": true,
+      "PowerPoint": true
+    }
+  },
+  {
+    "id": "government-bz",
+    "url": "https://www.werkenvoornederland.nl/vacatures/senior-data-engineer-BZ-2026-4457",
+    "reference": {
+      "title": "Senior Data Engineer",
+      "company": "Ministerie van Buitenlandse Zaken",
+      "anchors": [
+        "Microsoft Azure",
+        "datapipelines",
+        "DevOps"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "Microsoft Azure": true,
+      "datapipelines": true,
+      "DevOps": true
+    }
+  },
+  {
+    "id": "greenhouse-adyen",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8105603",
+    "reference": {
+      "title": "Supply Chain Data Engineer",
+      "company": "Adyen",
+      "anchors": [
+        "Pigment",
+        "Salesforce",
+        "Airflow"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "Pigment": true,
+      "Salesforce": true,
+      "Airflow": true
+    }
+  },
+  {
+    "id": "magnet-eiffel",
+    "url": "https://magnet.me/nl-NL/vacature/1109248/data-engineer",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "EIFFEL",
+      "anchors": [
+        "Microsoft Fabric",
+        "Azure",
+        "dataplatformen"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "Microsoft Fabric": true,
+      "Azure": true,
+      "dataplatformen": true
+    }
+  },
+  {
+    "id": "magnet-sincerius",
+    "url": "https://magnet.me/nl-NL/vacature/1123294/data-engineer",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "SINCERIUS",
+      "anchors": [
+        "Azure Data Factory",
+        "medallion",
+        "Kubernetes"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "Azure Data Factory": true,
+      "medallion": true,
+      "Kubernetes": true
+    }
+  },
+  {
+    "id": "f1-13",
+    "url": "https://nl.linkedin.com/jobs/view/data-engineer-at-adyen-4498499005",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "Adyen",
+      "location": "Amsterdam",
+      "anchors": [
+        "production ELT pipelines",
+        "3+ years",
+        "PySpark"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "production ELT pipelines": true,
+      "3+ years": true,
+      "PySpark": true
+    }
+  },
+  {
+    "id": "f1-14",
+    "url": "https://nl.linkedin.com/jobs/view/test-automation-data-engineer-at-abn-amro-bank-n-v-4490523624",
+    "reference": {
+      "title": "Test Automation & Data Engineer",
+      "company": "ABN AMRO Bank N.V.",
+      "location": "Amsterdam",
+      "anchors": [
+        "system and smoke tests",
+        "Azure Pipelines",
+        "Databricks"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "system and smoke tests": true,
+      "Azure Pipelines": true,
+      "Databricks": true
+    }
+  },
+  {
+    "id": "f1-15",
+    "url": "https://nl.linkedin.com/jobs/view/data-engineer-mle-at-huxley-4498536657",
+    "reference": {
+      "title": "Data Engineer / MLE",
+      "company": "Huxley",
+      "location": "Amsterdam",
+      "anchors": [
+        "Apache Kafka",
+        "model serving",
+        "FastAPI"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "Apache Kafka": true,
+      "model serving": true,
+      "FastAPI": true
+    }
+  },
+  {
+    "id": "f1-16",
+    "url": "https://nl.linkedin.com/jobs/view/data-engineer-at-marktlink-4494620306",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "Marktlink",
+      "location": "Amsterdam",
+      "anchors": [
+        "PostgreSQL",
+        "schema changes",
+        "4 years"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "PostgreSQL": true,
+      "schema changes": true,
+      "4 years": true
+    }
+  },
+  {
+    "id": "f1-17",
+    "url": "https://nl.indeed.com/viewjob?jk=bd9c8d6e7ee138b5",
+    "reference": {
+      "title": "Data engineer",
+      "company": "Gemeente Amsterdam",
+      "location": "Amsterdam",
+      "anchors": [
+        "datakwaliteit",
+        "SQL-queries",
+        "Python-scripts"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "datakwaliteit": true,
+      "SQL-queries": true,
+      "Python-scripts": true
+    }
+  },
+  {
+    "id": "f1-18",
+    "url": "https://nl.indeed.com/viewjob?jk=58d10a44a6d42eaf",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "Studytube",
+      "location": "Amsterdam",
+      "anchors": [
+        "Snowflake",
+        "Databricks",
+        "idempotent"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "Snowflake": true,
+      "Databricks": true,
+      "idempotent": true
+    }
+  },
+  {
+    "id": "f1-19",
+    "url": "https://nl.indeed.com/viewjob?jk=a9900b402f532d5a",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "NGAGE",
+      "location": "Amsterdam",
+      "anchors": [
+        "Azure Data Factory",
+        "3 jaar",
+        "CI/CD"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "Azure Data Factory": true,
+      "3 jaar": true,
+      "CI/CD": true
+    }
+  },
+  {
+    "id": "f1-20",
+    "url": "https://nl.indeed.com/viewjob?jk=20535f93d95a8976",
+    "reference": {
+      "title": "Data & Product Engineer (Dutch speaking)",
+      "company": "LOGEX",
+      "location": "Amsterdam",
+      "anchors": [
+        "Claude Debussylaan"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-21",
+    "url": "https://nl.indeed.com/viewjob?jk=dd85f9e3c64adc61",
+    "reference": {
+      "title": "Software Engineer Data Platform",
+      "company": "NN Group",
+      "location": "Amsterdam",
+      "anchors": [
+        "PySpark",
+        "medallion",
+        "code reviews"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "PySpark": true,
+      "medallion": true,
+      "code reviews": true
+    }
+  },
+  {
+    "id": "f1-22",
+    "url": "https://nl.indeed.com/viewjob?jk=d406396712b3bba5",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "SThree",
+      "location": "Amsterdam",
+      "anchors": [
+        "data pipelines",
+        "analytics"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-23",
+    "url": "https://jobs.lever.co/insify/33fa6c39-58db-40ba-878d-e55a75d3b0e3",
+    "reference": {
+      "title": "Data Engineering & Analytics Manager",
+      "company": "Insify",
+      "location": "Amsterdam",
+      "anchors": [
+        "dbt",
+        "data contracts",
+        "warehouse"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-24",
+    "url": "https://jobs.lever.co/bloomon/db8c8eeb-05aa-4ee2-8c47-fa960e8dfc33",
+    "reference": {
+      "title": "Head of Developer Experience (DevEx)",
+      "company": "Bloom & Wild Group",
+      "location": "Amsterdam",
+      "anchors": [
+        "Paved Road",
+        "Terraform",
+        "CI/CD"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-25",
+    "url": "https://jobs.lever.co/insify/076b159a-2824-40fe-b00a-f3648f598093",
+    "reference": {
+      "title": "Senior/Staff Software Engineer, Insurance Platform",
+      "company": "Insify",
+      "location": "Amsterdam",
+      "anchors": [
+        "TypeScript",
+        "AWS"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-26",
+    "url": "https://jobs.lever.co/protolabs/8678f2c0-004d-4df7-9026-0ef8739874bb",
+    "reference": {
+      "title": "Senior Machine Learning Engineer - AI Technical Lead",
+      "company": "Protolabs",
+      "location": "Amsterdam",
+      "anchors": [
+        "Python",
+        "CI/CD"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-27",
+    "url": "https://jobs.ashbyhq.com/datasnipper/8ab0696f-b027-4683-a5de-edd346e0edcc",
+    "reference": {
+      "title": "Senior Data Engineer",
+      "company": "DataSnipper",
+      "location": "Amsterdam",
+      "anchors": [
+        "Snowflake",
+        "Terraform",
+        "Salesforce"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-28",
+    "url": "https://jobs.ashbyhq.com/stream/7b5db472-97a0-497f-9c5e-ab5883bfc5b9",
+    "reference": {
+      "title": "Lead Data Engineer",
+      "company": "Stream",
+      "location": "Amsterdam",
+      "anchors": [
+        "technical owner",
+        "AWS"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-29",
+    "url": "https://jobs.ashbyhq.com/blocktech/afb56892-8d26-4783-85ab-b1262239bd2c",
+    "reference": {
+      "title": "Senior Software Engineer | Data Infrastructure | Rust",
+      "company": "BlockTech",
+      "location": "Amsterdam",
+      "anchors": [
+        "Kafka",
+        "PostgreSQL",
+        "Rust"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-30",
+    "url": "https://jobs.ashbyhq.com/datasnipper/5820263e-a066-4217-a0b2-6ce8eaad663d",
+    "reference": {
+      "title": "GTM Engineer",
+      "company": "DataSnipper",
+      "location": "Amsterdam",
+      "anchors": [
+        "Snowflake",
+        "Business Operations"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-31",
+    "url": "https://jobs.ashbyhq.com/everfield/7dbbaaf8-c1da-4d25-a4f9-933914d61e3a",
+    "reference": {
+      "title": "Senior Data Engineer",
+      "company": "Everfield",
+      "location": "Amsterdam",
+      "anchors": [
+        "Databricks",
+        "Python",
+        "SQL"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-32",
+    "url": "https://jobs.ashbyhq.com/datasnipper/56f42236-ae35-4510-b4e6-41d89431ab0a",
+    "reference": {
+      "title": "Software Engineer - Document Intelligence",
+      "company": "DataSnipper",
+      "location": "Amsterdam",
+      "anchors": [
+        "data-intensive systems",
+        "production-ready solutions"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-33",
+    "url": "https://miele.wd3.myworkdayjobs.com/miele-jobs/job/Amsterdam/Senior-Data-and-AI-Engineer_R5004",
+    "reference": {
+      "title": "Senior Data and AI Engineer",
+      "company": "Miele X",
+      "location": "Amsterdam",
+      "anchors": [
+        "Databricks",
+        "Python",
+        "dbt"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-34",
+    "url": "https://ayvens.wd3.myworkdayjobs.com/en-US/AyvensCareers/job/Data-Engineer-met-BI-Focus_JR_10039104-1",
+    "reference": {
+      "title": "Data Engineer met BI Focus",
+      "company": "Ayvens",
+      "location": "Amsterdam",
+      "anchors": [
+        "Data Factory",
+        "Python",
+        "SQL"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-35",
+    "url": "https://accenture.wd103.myworkdayjobs.com/avanadecareers/job/Amsterdam/Data-Engineer-Consultant_R00372561",
+    "reference": {
+      "title": "Data Engineer Consultant",
+      "company": "Avanade",
+      "location": "Amsterdam",
+      "anchors": [
+        "Databricks",
+        "dbt",
+        "Unity Catalog"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-36",
+    "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Amsterdam/Data-Engineering-AWS-GCP_R00258687-1",
+    "reference": {
+      "title": "Data Engineering AWS/GCP",
+      "company": "Accenture",
+      "location": "Amsterdam",
+      "anchors": [
+        "BigQuery",
+        "Spark",
+        "Kafka"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-37",
+    "url": "https://nngroup.wd3.myworkdayjobs.com/pl-PL/WDExternal/job/Data-Engineer-bij-BeFrank_REQ2707037",
+    "reference": {
+      "title": "Data Engineer bij BeFrank",
+      "company": "BeFrank",
+      "location": "Amsterdam",
+      "anchors": [
+        "ruwe data",
+        "software architectuur"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-38",
+    "url": "https://umusic.wd5.myworkdayjobs.com/en-US/umgaw/job/Amsterdam-Netherlands/Senior-Java-Engineer--Trust-and-Safety_UMG-28195",
+    "reference": {
+      "title": "Senior Java Engineer, Trust and Safety",
+      "company": "Universal Music Group",
+      "location": "Amsterdam",
+      "anchors": [
+        "Java",
+        "Data Analyst Engineer"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": true
+    },
+    "web_status": "empty_or_js_shell",
+    "web_checks": null
+  },
+  {
+    "id": "f1-39",
+    "url": "https://magnet.me/nl-NL/vacature/1094380/data-engineer",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "Studytube",
+      "location": "Amsterdam",
+      "anchors": [
+        "Snowflake",
+        "Databricks",
+        "idempotent"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "Snowflake": true,
+      "Databricks": true,
+      "idempotent": true
+    }
+  },
+  {
+    "id": "f1-40",
+    "url": "https://magnet.me/nl-NL/vacature/1122762/data-engineering-open-position",
+    "reference": {
+      "title": "Data Engineering open position",
+      "company": "Xccelerated",
+      "location": "Amsterdam",
+      "anchors": [
+        "Spark",
+        "Kafka",
+        "Airflow"
+      ],
+      "basis": "indexed_posting_snapshot",
+      "identity_review": false
+    },
+    "web_status": "unavailable",
+    "web_checks": null
+  },
+  {
+    "id": "f1-41",
+    "url": "https://magnet.me/nl-NL/vacature/1115094/data-engineer",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "Vattenfall",
+      "location": "Amsterdam",
+      "anchors": [
+        "Business Area Wind",
+        "offshore wind farms",
+        "operational and technical data"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "Business Area Wind": true,
+      "offshore wind farms": true,
+      "operational and technical data": true
+    }
+  },
+  {
+    "id": "f1-42",
+    "url": "https://magnet.me/nl-NL/vacature/1050641/data-engineer",
+    "reference": {
+      "title": "Data Engineer",
+      "company": "Klimaatroute",
+      "location": "Amsterdam",
+      "anchors": [
+        "Finance, Operations en Commercie",
+        "ETL-processen",
+        "datamappingen"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "Finance, Operations en Commercie": true,
+      "ETL-processen": true,
+      "datamappingen": true
+    }
+  },
+  {
+    "id": "f1-43",
+    "url": "https://job-boards.greenhouse.io/imc/jobs/5013526101",
+    "reference": {
+      "title": "Trading Data Software Engineer",
+      "company": "IMC",
+      "location": "Amsterdam",
+      "anchors": [
+        "Global VMM Data",
+        "petabytes",
+        "Java"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "Global VMM Data": true,
+      "petabytes": true,
+      "Java": true
+    }
+  },
+  {
+    "id": "f1-44",
+    "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8288641",
+    "reference": {
+      "title": "Core Data Engineer",
+      "company": "Flow Traders",
+      "location": "Amsterdam",
+      "anchors": [
+        "data quality",
+        "Python",
+        "relational databases"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "data quality": true,
+      "Python": true,
+      "relational databases": true
+    }
+  },
+  {
+    "id": "f1-45",
+    "url": "https://job-boards.greenhouse.io/flowtraders/jobs/8288690",
+    "reference": {
+      "title": "Senior Data Platform Engineer",
+      "company": "Flow Traders",
+      "location": "Amsterdam",
+      "anchors": [
+        "storage formats",
+        "distributed systems",
+        "8+ years"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "storage formats": true,
+      "distributed systems": true,
+      "8+ years": true
+    }
+  },
+  {
+    "id": "f1-46",
+    "url": "https://job-boards.greenhouse.io/adyen/jobs/8411308",
+    "reference": {
+      "title": "Product Manager - Business Intelligence and Data DevEx",
+      "company": "Adyen",
+      "location": "Amsterdam",
+      "anchors": [
+        "time-to-insight",
+        "conversational analytics",
+        "3+ years"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "time-to-insight": true,
+      "conversational analytics": true,
+      "3+ years": true
+    }
+  },
+  {
+    "id": "f1-47",
+    "url": "https://job-boards.greenhouse.io/altanaai/jobs/8034242003",
+    "reference": {
+      "title": "Staff AI Deployment Engineer, Amsterdam",
+      "company": "Altana",
+      "location": "Amsterdam",
+      "anchors": [
+        "agentic AI workflows",
+        "function calling",
+        "human-in-the-loop"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "agentic AI workflows": true,
+      "function calling": true,
+      "human-in-the-loop": true
+    }
+  },
+  {
+    "id": "f1-48",
+    "url": "https://job-boards.greenhouse.io/orbisk/jobs/5004855101",
+    "reference": {
+      "title": "Senior Data Engineer",
+      "company": "Orbisk",
+      "location": "Amsterdam",
+      "anchors": [
+        "BigQuery",
+        "Google Cloud Platform",
+        "6+ years"
+      ]
+    },
+    "web_status": "body_observed",
+    "web_checks": {
+      "title": true,
+      "company": true,
+      "location": true,
+      "BigQuery": true,
+      "Google Cloud Platform": true,
+      "6+ years": true
+    }
+  }
+]

@@ -1,0 +1,8 @@
+build/
+private/
+.aipm/
+__pycache__/
+*.build.log
+.env
+.env.*
+.venv/

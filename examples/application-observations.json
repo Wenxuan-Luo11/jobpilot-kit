@@ -1,0 +1,11 @@
+{
+  "source_url": "https://careers.example.com/jobs/example",
+  "job_id": "EXAMPLE-001",
+  "captured_at": "2026-12-02T00:00:00Z",
+  "review_reached": false,
+  "blocker": "Example: authentication required before later questions",
+  "pages": [
+    {"id": "sign-in", "observed": true, "questions": []},
+    {"id": "application-questions", "observed": false, "questions": []}
+  ]
+}

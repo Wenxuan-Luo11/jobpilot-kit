@@ -1,0 +1,14 @@
+[
+  {"id":"linkedin-noa","url":"https://www.linkedin.com/jobs/view/4489598068/","title":"AI Native Growth Marketer","company":"Docplanner","anchors":["Noa Notes","first session","landing pages"]},
+  {"id":"linkedin-strativ","url":"https://www.linkedin.com/jobs/view/4499232359/","title":"AI Engineer","company":"Strativ Group","anchors":["12-month","RAG","Docker"]},
+  {"id":"indeed-good-company","url":"https://nl.indeed.com/viewjob?jk=3db13903e8b535d6","title":"AI Engineer","company":"Good Company","anchors":["RAG","Python","Azure"]},
+  {"id":"indeed-dev-talents","url":"https://nl.indeed.com/viewjob?jk=e7052279c1e856f7","title":"AI Developer","company":"Dev Talents","anchors":["midlance","FastAPI","Kubernetes"]},
+  {"id":"recruitee-metyis","url":"https://metyisag.recruitee.com/o/ai-solutions-engineer-5","title":"AI Solutions Engineer","company":"Metyis","anchors":["harness engineering","knowledge graphs","LangGraph"]},
+  {"id":"recruitee-sunweb","url":"https://jobs.sunwebgroup.com/o/ai-continuous-improvement-specialist","title":"AI Continuous Improvement Specialist","company":"Sunweb Group","anchors":["discovery workshops","approved data sources","retrieval"]},
+  {"id":"workday-applied-ai","url":"https://workday.wd5.myworkdayjobs.com/Workday/job/Netherlands-Amsterdam/Associate-Applied-AI-Architect--Entry-Level-_JR-0112023","title":"Associate Applied AI Architect","company":"Workday","anchors":["Agent Test Drives","playbooks","Model Context Protocol"]},
+  {"id":"emply-atradius","url":"https://careers.atradius.com/ad/ai-innovation-governance-intern/3hxr5r","title":"AI & Innovation Governance Intern","company":"Atradius","anchors":["AI Registry","Steering Board","PowerPoint"]},
+  {"id":"government-bz","url":"https://www.werkenvoornederland.nl/vacatures/senior-data-engineer-BZ-2026-4457","title":"Senior Data Engineer","company":"Ministerie van Buitenlandse Zaken","anchors":["Microsoft Azure","datapipelines","DevOps"]},
+  {"id":"greenhouse-adyen","url":"https://job-boards.greenhouse.io/adyen/jobs/8105603","title":"Supply Chain Data Engineer","company":"Adyen","anchors":["Pigment","Salesforce","Airflow"]},
+  {"id":"magnet-eiffel","url":"https://magnet.me/nl-NL/vacature/1109248/data-engineer","title":"Data Engineer","company":"EIFFEL","anchors":["Microsoft Fabric","Azure","dataplatformen"]},
+  {"id":"magnet-sincerius","url":"https://magnet.me/nl-NL/vacature/1123294/data-engineer","title":"Data Engineer","company":"SINCERIUS","anchors":["Azure Data Factory","medallion","Kubernetes"]}
+]
