@@ -3,7 +3,7 @@ Application workflow and acceptance
 1. Read the exact job. Verify employer, title and requisition or equivalent URL.
 2. Use the confirmed original resume and supplied cover-letter text. Compile
    and inspect the PDFs. Keep source, exports and logs private.
-3. Inventory the actual form. Draft answers with evidence and mark unknowns.
+3. Inventory actual fields, wording, required flags, options, conditional paths and evidence. Use examples/application-observations.json. Never record login values. Draft evidence-backed answers; unknowns stay null. Report any unseen steps, and resume the existing application after authorized login.
 4. With authorization, fill and upload. Re-read the live fields and attachment
    names. Compare with the intended values, including phone country, salary
    period and currency, and whether sponsorship refers to the future.

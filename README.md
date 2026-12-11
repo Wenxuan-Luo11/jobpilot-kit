@@ -17,7 +17,7 @@ python verify_demo.py
 ```
 
 Open `build/quickstart/` for the synthetic JD, partial question inventory,
-one-page resume and one-page cover letter. The example uses fixture data;
+one-page resume and one-page cover letter. An empty Tectonic cache may take a few minutes on first use while it downloads resources. The example uses fixture data;
 it does not open a real application. Pick a fresh output directory with
 `--output-dir build/another-run` to repeat it.
 

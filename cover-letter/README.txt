@@ -21,3 +21,4 @@ cutting evidence. Preserve the role, employer, factual claims, concrete results,
 salutation, sign-off, and contact details. Recompile, inspect the full page and
 return the edited prose together with the PDF/TEX so the candidate can compare.
 The exporter itself does not rewrite prose or call a model.
+Keep the letter's 11 pt body, spacing below the role title, and upright 10 pt contact line. Verify the A4 page, visible sign-off, and email and dial link targets.
