@@ -6,7 +6,7 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![TeX Engine: Tectonic](https://img.shields.io/badge/LaTeX-Tectonic-teal.svg)](https://tectonic-typesetting.github.io/)
 [![Browser Evals: Playwright](https://img.shields.io/badge/Evals-Playwright%20Chromium-green.svg)](https://playwright.dev/)
-[![Version: 0.2.0](https://img.shields.io/badge/Version-0.2.0-orange.svg)](VERSION)
+[![Version: 0.3.0](https://img.shields.io/badge/Version-0.3.0-orange.svg)](VERSION)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 *Go from a job posting to a reviewed application without losing factual accuracy, breaking LaTeX layouts, or letting an agent submit the wrong version behind your back.*
@@ -19,7 +19,7 @@
 
 ## 📌 Executive Summary
 
-**JobPilot Kit** (`v0.2.0`) started with a narrow, practical problem: tailoring a single LaTeX résumé to a job description without drifting from the candidate's real facts or breaking a one-page layout.
+**JobPilot Kit** (`v0.3.0`) started with a narrow, practical problem: tailoring a single LaTeX résumé to a job description without drifting from the candidate's real facts or breaking a one-page layout.
 
 Using it as a **builder-as-user across 30+ real applications (developer-reported)** exposed why "one-click mass-apply" tools fail candidates: the hard part isn't generating text faster—it's making every step **inspectable, recoverable when job boards break, and strictly gated before submission**.
 
