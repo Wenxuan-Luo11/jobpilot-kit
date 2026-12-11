@@ -26,7 +26,7 @@ through Playwright. On Linux, add `--with-deps` to the browser install command.
 
 ```sh
 python -m pip install -r requirements-browser.txt
-python -m playwright install chromium
+python -m playwright install --only-shell chromium
 ```
 
 Set `RUN_BROWSER_TESTS=1` (PowerShell: `$env:RUN_BROWSER_TESTS = '1'`;
@@ -34,6 +34,7 @@ macOS/Linux: `export RUN_BROWSER_TESTS=1`), then run
 `python -m unittest discover -s tests`. The browser fixtures intercept
 network requests and exercise the approval gate and receipt without applying
 for a job. CI runs the same demo and tests, plus the resume overflow regression.
+
 ## Job intake and application questions
 
 F1 now includes a runnable public-page reader plus a browser-agent fallback. F3 includes a reusable inspection workflow and a validated question inventory; it does not autonomously traverse application sites. Read [job-intake skill](skills/job-intake/SKILL.md) with your browser-enabled LLM agent. You can ask: "Use this skill to read this job URL, tailor my latest resume, and inspect application questions."
